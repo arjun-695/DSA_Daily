@@ -78,7 +78,7 @@ public class Main {
     private static int countLE(int[] arr, int val){
         int low = 0; int high = arr.length;
         while(low < high){
-            int mid = low + (high - low) >> 2;
+            int mid = low + (high - low) / 2;
             if(arr[mid] <= val) low = mid + 1;
             else high = mid;
         }
@@ -88,7 +88,7 @@ public class Main {
     private static int countGE(int[] arr, int val){
         int low = 0; int high = arr.length;
         while(low < high){
-            int mid = low + (high - low) >> 2;
+            int mid = low + (high - low) / 2;
             if(arr[mid] < val) low = mid + 1;
             else high = mid;
         }
